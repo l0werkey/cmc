@@ -37,7 +37,7 @@ Requires Go 1.21+.
 ## Quick start
 
 ```bash
-export OPENROUTER_API_KEY=sk-ant-...   # or OPENAI_API_KEY / ANTHROPIC_API_KEY
+export OPENROUTER_API_KEY=sk-...   # or OPENAI_API_KEY / ANTHROPIC_API_KEY
 
 cmc auth.go                           # dry-run: shows diff, asks to apply
 cmc auth.go --apply                   # apply immediately
