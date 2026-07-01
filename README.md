@@ -25,7 +25,7 @@ Multiple files run in parallel, each through the full pipeline.
 ## Install
 
 ```bash
-git clone https://github.com/lowerkey/cmc
+git clone https://github.com/l0werkey/cmc
 cd cmc
 go build -o cmc .
 ```
@@ -37,7 +37,7 @@ Requires Go 1.21+.
 ## Quick start
 
 ```bash
-export ANTHROPIC_API_KEY=sk-ant-...   # or OPENAI_API_KEY / OPENROUTER_API_KEY
+export OPENROUTER_API_KEY=sk-ant-...   # or OPENAI_API_KEY / ANTHROPIC_API_KEY
 
 cmc auth.go                           # dry-run: shows diff, asks to apply
 cmc auth.go --apply                   # apply immediately
